@@ -52,4 +52,4 @@ Want to customize this project? Fork it and make it yours!
 
 🔗 Live Demo
 Will be added after deployment
-🌐 GitHub Pages: https://vrukas3010.github.io/mini-amazon-clone
+🌐 GitHub Pages:  https://github.com/vru3010/mini-amazon-clone
